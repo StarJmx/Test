@@ -1,12 +1,5 @@
 from __future__ import unicode_literals
 
-"""
-Refactored version of `XGB_R_MOFsCrPbCdAs.py`.
-
-This script keeps the main workflow, parameters, paths, and figures,
-while organizing the code into functions.
-"""
-
 from pathlib import Path
 import pickle
 
@@ -21,6 +14,7 @@ from sklearn.inspection import plot_partial_dependence
 from xgboost import XGBRegressor as xGB
 
 
+# Load data. Final_dataset.xlsx refers to the dataset used for training the model after preprocessing is completed.
 BASE_DIR = Path(__file__).resolve().parent
 DATA_PATH = BASE_DIR / "data" / "final_dataset.xlsx"
 MODEL_PATH = BASE_DIR / "pkl" / "MOFsCrPbCdAs_XGB_R.pkl"

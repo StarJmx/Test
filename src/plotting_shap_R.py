@@ -7,7 +7,7 @@ shap.initjs()
 
 
 # ============================================================================
-# Load data
+# Load data. Final_dataset.xlsx refers to the dataset used for training the model after preprocessing is completed.
 # ============================================================================
 data = pd.read_excel(r"data/final_dataset.xlsx", sheet_name='Sheet_R')
 feature_names = data.columns
